@@ -1,0 +1,67 @@
+{
+  "name": "agent-toolbelt",
+  "owner": {
+    "name": "agent-toolbelt"
+  },
+  "metadata": {
+    "description": "Plugins and mods for coding-agent sessions, each pinned to a tagged release"
+  },
+  "plugins": [
+    {
+      "name": "conventions",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/agent-toolbelt/agent-toolkit.git",
+        "path": "plugins/conventions",
+        "ref": "conventions--v0.1.0",
+        "sha": "4edf55d216c9f1641e7bb01399c051f3b20a0b8e"
+      }
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "b48c832f0f809c1b5658edbb838c2521b72f2413"
+      }
+    },
+    {
+      "name": "integrations",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/agent-toolbelt/agent-toolkit.git",
+        "path": "plugins/integrations",
+        "ref": "integrations--v0.1.0",
+        "sha": "4edf55d216c9f1641e7bb01399c051f3b20a0b8e"
+      }
+    },
+    {
+      "name": "layout-mod",
+      "source": {
+        "source": "github",
+        "repo": "agent-toolbelt/layout-mod",
+        "ref": "layout-mod--v0.1.0",
+        "sha": "7fe88a74ebf771349c46678ee064162fc131c1aa"
+      }
+    },
+    {
+      "name": "pipeline",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/agent-toolbelt/agent-toolkit.git",
+        "path": "plugins/pipeline",
+        "ref": "pipeline--v0.1.0",
+        "sha": "4edf55d216c9f1641e7bb01399c051f3b20a0b8e"
+      }
+    },
+    {
+      "name": "statusline-mod",
+      "source": {
+        "source": "github",
+        "repo": "agent-toolbelt/statusline-mod",
+        "ref": "statusline-mod--v0.1.0",
+        "sha": "0f3e22f090bc4e94f6ca41d4f7eec483b867607f"
+      }
+    }
+  ]
+}
