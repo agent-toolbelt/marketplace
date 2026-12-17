@@ -50,8 +50,8 @@
         "source": "git-subdir",
         "url": "https://github.com/agent-toolbelt/agent-toolkit.git",
         "path": "plugins/pipeline",
-        "ref": "pipeline--v0.5.0",
-        "sha": "1cc6b20ea142e4cd1b20043be1c612ee9fffd32a"
+        "ref": "pipeline--v0.6.0",
+        "sha": "f70b7d3a8f1f74b33b3dc63f63d0ec0f5755362e"
       }
     },
     {
